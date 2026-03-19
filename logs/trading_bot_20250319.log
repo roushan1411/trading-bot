@@ -1,0 +1,93 @@
+2025-03-19T08:12:01 | INFO     | trading_bot      | Logging initialised → /path/to/trading_bot/logs/trading_bot_20250319.log
+2025-03-19T08:12:01 | INFO     | trading_bot.cli  | Command: place-order | args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'price': None, 'stop_price': None, 'time_in_force': 'GTC', 'api_key': None, 'api_secret': None, 'log_level': 'INFO'}
+2025-03-19T08:12:01 | INFO     | trading_bot.client | BinanceFuturesClient initialised → https://testnet.binancefuture.com
+2025-03-19T08:12:01 | INFO     | trading_bot.orders | MARKET order request → symbol=BTCUSDT side=BUY type=MARKET qty=0.01
+2025-03-19T08:12:01 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | body={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1742371921412, 'recvWindow': 5000}
+2025-03-19T08:12:02 | DEBUG    | trading_bot.client | Response [200] https://testnet.binancefuture.com/fapi/v1/order → {"orderId":4751832904,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-Cb7ytekJaLFXuLMzWAUJE","price":"0","avgPrice":"83412.50","origQty":"0.01","executedQty":"0.01","cumQuote":"834.1250","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1742371922018}
+2025-03-19T08:12:02 | INFO     | trading_bot.client | Order placed → orderId=4751832904 status=FILLED
+2025-03-19T08:12:02 | INFO     | trading_bot.orders | MARKET order response → {
+  "orderId": 4751832904,
+  "symbol": "BTCUSDT",
+  "status": "FILLED",
+  "clientOrderId": "x-Cb7ytekJaLFXuLMzWAUJE",
+  "price": "0",
+  "avgPrice": "83412.50",
+  "origQty": "0.01",
+  "executedQty": "0.01",
+  "cumQuote": "834.1250",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "0",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "updateTime": 1742371922018
+}
+
+2025-03-19T08:15:44 | INFO     | trading_bot      | Logging initialised → /path/to/trading_bot/logs/trading_bot_20250319.log
+2025-03-19T08:15:44 | INFO     | trading_bot.cli  | Command: place-order | args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '85000', 'stop_price': None, 'time_in_force': 'GTC', 'api_key': None, 'api_secret': None, 'log_level': 'INFO'}
+2025-03-19T08:15:44 | INFO     | trading_bot.client | BinanceFuturesClient initialised → https://testnet.binancefuture.com
+2025-03-19T08:15:44 | INFO     | trading_bot.orders | LIMIT order request → symbol=BTCUSDT side=SELL qty=0.01 price=85000 tif=GTC
+2025-03-19T08:15:44 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | body={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '85000', 'timeInForce': 'GTC', 'timestamp': 1742372144887, 'recvWindow': 5000}
+2025-03-19T08:15:45 | DEBUG    | trading_bot.client | Response [200] https://testnet.binancefuture.com/fapi/v1/order → {"orderId":4751834217,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-Cb7ytekAbKWqzNpLRVcTH","price":"85000","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1742372145102}
+2025-03-19T08:15:45 | INFO     | trading_bot.client | Order placed → orderId=4751834217 status=NEW
+2025-03-19T08:15:45 | INFO     | trading_bot.orders | LIMIT order response → {
+  "orderId": 4751834217,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "x-Cb7ytekAbKWqzNpLRVcTH",
+  "price": "85000",
+  "avgPrice": "0",
+  "origQty": "0.01",
+  "executedQty": "0",
+  "cumQuote": "0",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "SELL",
+  "positionSide": "BOTH",
+  "stopPrice": "0",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "updateTime": 1742372145102
+}
+
+2025-03-19T08:18:02 | INFO     | trading_bot      | Logging initialised → /path/to/trading_bot/logs/trading_bot_20250319.log
+2025-03-19T08:18:02 | INFO     | trading_bot.cli  | Command: place-order | args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.01', 'price': None, 'stop_price': '80000', 'time_in_force': 'GTC', 'api_key': None, 'api_secret': None, 'log_level': 'INFO'}
+2025-03-19T08:18:02 | INFO     | trading_bot.client | BinanceFuturesClient initialised → https://testnet.binancefuture.com
+2025-03-19T08:18:02 | INFO     | trading_bot.orders | STOP_MARKET order request → symbol=BTCUSDT side=BUY qty=0.01 stopPrice=80000
+2025-03-19T08:18:02 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | body={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.01', 'stopPrice': '80000', 'timestamp': 1742372282341, 'recvWindow': 5000}
+2025-03-19T08:18:03 | DEBUG    | trading_bot.client | Response [200] https://testnet.binancefuture.com/fapi/v1/order → {"orderId":4751836055,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-Cb7ytekQmTzRpXoKJnVwL","price":"0","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"80000","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1742372283019}
+2025-03-19T08:18:03 | INFO     | trading_bot.client | Order placed → orderId=4751836055 status=NEW
+2025-03-19T08:18:03 | INFO     | trading_bot.orders | STOP_MARKET order response → {
+  "orderId": 4751836055,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "x-Cb7ytekQmTzRpXoKJnVwL",
+  "price": "0",
+  "avgPrice": "0",
+  "origQty": "0.01",
+  "executedQty": "0",
+  "cumQuote": "0",
+  "timeInForce": "GTC",
+  "type": "STOP_MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "80000",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "STOP_MARKET",
+  "updateTime": 1742372283019
+}
+
+2025-03-19T08:21:10 | INFO     | trading_bot      | Logging initialised → /path/to/trading_bot/logs/trading_bot_20250319.log
+2025-03-19T08:21:10 | INFO     | trading_bot.cli  | Command: place-order | args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '-5', 'price': None, 'stop_price': None, 'time_in_force': 'GTC'}
+2025-03-19T08:21:10 | ERROR    | trading_bot.orders | MARKET order failed: Quantity must be greater than zero, got -5.

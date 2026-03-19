@@ -1,0 +1,24 @@
+2026-03-19T12:07:21 | INFO     | trading_bot | Logging initialised → /home/claude/trading_bot/logs/trading_bot_20260319.log
+2026-03-19T12:07:21 | INFO     | trading_bot.cli | Command: place-order | args: {'api_key': None, 'api_secret': None, 'log_level': 'INFO', 'command': 'place-order', 'symbol': 'BTCUSDT', 'side': 'HODL', 'type': 'MARKET', 'quantity': '0.01', 'price': None, 'stop_price': None, 'time_in_force': 'GTC'}
+2026-03-19T12:07:30 | INFO     | trading_bot | Logging initialised → /home/claude/trading_bot/logs/trading_bot_20260319.log
+2026-03-19T12:07:30 | INFO     | trading_bot.cli | Command: place-order | args: {'api_key': None, 'api_secret': None, 'log_level': 'INFO', 'command': 'place-order', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.01', 'price': None, 'stop_price': None, 'time_in_force': 'GTC'}
+2026-03-19T19:11:26 | INFO     | trading_bot | Logging initialised → C:\Users\91935\Downloads\trading_bot\trading_bot\logs\trading_bot_20260319.log
+2026-03-19T19:11:26 | INFO     | trading_bot.cli | Command: place-order | args: {'api_key': None, 'api_secret': None, 'log_level': 'INFO', 'command': 'place-order', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'price': None, 'stop_price': None, 'time_in_force': 'GTC'}
+2026-03-19T19:15:18 | INFO     | trading_bot | Logging initialised → C:\Users\91935\Downloads\trading_bot\trading_bot\logs\trading_bot_20260319.log
+2026-03-19T19:15:18 | INFO     | trading_bot.cli | Command: place-order | args: {'api_key': None, 'api_secret': None, 'log_level': 'INFO', 'command': 'place-order', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'price': None, 'stop_price': None, 'time_in_force': 'GTC'}
+2026-03-19T19:15:18 | INFO     | trading_bot.client | BinanceFuturesClient initialised → https://testnet.binancefuture.com
+2026-03-19T19:15:18 | INFO     | trading_bot.orders | MARKET order request → symbol=BTCUSDT side=BUY qty=0.01
+2026-03-19T19:15:18 | INFO     | trading_bot.client | Placing order → symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None
+2026-03-19T19:15:18 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | body={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1773927918266, 'recvWindow': 5000}
+2026-03-19T19:15:25 | DEBUG    | trading_bot.client | Response [401] https://testnet.binancefuture.com/fapi/v1/order → {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-19T19:15:25 | ERROR    | trading_bot.orders | MARKET order failed: Binance API error -2015: Invalid API-key, IP, or permissions for action
+2026-03-19T19:22:44 | INFO     | trading_bot | Logging initialised → C:\Users\91935\Downloads\trading_bot\trading_bot\logs\trading_bot_20260319.log
+2026-03-19T19:22:44 | INFO     | trading_bot.cli | Command: place-order | args: {'api_key': None, 'api_secret': None, 'log_level': 'INFO', 'command': 'place-order', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '85000', 'stop_price': None, 'time_in_force': 'GTC'}
+2026-03-19T19:22:44 | INFO     | trading_bot.client | BinanceFuturesClient initialised → https://testnet.binancefuture.com
+2026-03-19T19:22:44 | INFO     | trading_bot.orders | LIMIT order request → symbol=BTCUSDT side=SELL qty=0.01 price=85000 tif=GTC
+2026-03-19T19:22:44 | INFO     | trading_bot.client | Placing order → symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=85000
+2026-03-19T19:22:44 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | body={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '85000', 'timeInForce': 'GTC', 'timestamp': 1773928364906, 'recvWindow': 5000}
+2026-03-19T19:22:45 | DEBUG    | trading_bot.client | Response [401] https://testnet.binancefuture.com/fapi/v1/order → {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-19T19:22:45 | ERROR    | trading_bot.orders | LIMIT order failed: Binance API error -2015: Invalid API-key, IP, or permissions for action
+2026-03-19T19:22:52 | INFO     | trading_bot | Logging initialised → C:\Users\91935\Downloads\trading_bot\trading_bot\logs\trading_bot_20260319.log
+2026-03-19T19:22:52 | INFO     | trading_bot.cli | Command: place-order | args: {'api_key': None, 'api_secret': None, 'log_level': 'INFO', 'command': 'place-order', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.01', 'price': None, 'stop_price': '80000', 'time_in_force': 'GTC'}
